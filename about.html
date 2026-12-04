@@ -4,12 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | SGO</title>
-  <meta name="description" content="Summit Gear &amp; Outdoor (SGO) website, Group 4 Chapter 12 project.">
+  <meta name="description" content="Summit Gear &amp; Outdoor (SGO): backpacks, tents, sleep systems and camp accessories.">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="">
 <header class="site-header">
-  <a class="site-title" href="index.html">SGO</a>
+  <a class="site-logo" href="index.html" aria-label="Summit Gear &amp; Outdoor, home">
+    <span class="site-logo__top">Summit</span>
+    <span class="site-logo__bottom">Gear &amp; Outdoor</span>
+  </a>
   <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   <div class="header-right">
     <nav class="main-nav" aria-label="Main"><a href="shop.html">Shop</a><a href="products.html">Products</a><a href="about.html" class="active" aria-current="page">About</a><a href="contact.html">Contact</a></nav>
@@ -25,38 +28,79 @@
 
   <section class="about-intro">
     <div class="about-intro__text">
-      <h2 class="heading-lg">About SGO</h2>
-      <p>A short blurb about Summit Gear &amp; Outdoor goes here: who we are, what we make, and why we love getting outside.</p>
+      <h1 class="heading-lg">About SGO</h1>
+      <p>Summit Gear &amp; Outdoor makes gear for people who like to get outside. We design and sell four product lines: TrailPro Backpacks, AlpineLite Tents, SummitSleep Systems and TrekCore Accessories.</p>
+      <p>Customers can buy online or in our retail stores. Over the last five years, revenue has grown from $12.8 million to $18.75 million, and we sold 19,720 products in 2026. Our goal is to stand out through better product design, not lower prices.</p>
     </div>
-    <img class="about-intro__img" src="images/living-room.jpg" alt="Sunlit living room with a sofa and floor lamp">
+    <img class="about-intro__img" src="images/trailpro-backpack.jpg" alt="TrailPro backpack on a mountain ridge">
   </section>
 
   <section class="people">
-    <h2 class="heading-lg">People</h2>
-    <div class="people-grid">
+    <h2 class="heading-lg">Leadership</h2>
+    <div class="leaders">
       <article class="person">
-        <img src="images/person-1.jpg" alt="Team member photo placeholder" loading="lazy">
-        <h3>Name</h3>
-        <p class="role">Role</p>
-        <p>A line or two about this person.</p>
+        <img src="images/person-2.jpg" alt="Portrait placeholder for Daniel Brooks" loading="lazy">
+        <h3>Daniel Brooks</h3>
+        <p class="role">Chief Executive Officer</p>
+        <p>Sets SGO&rsquo;s direction and works with the President to grow the business.</p>
       </article>
       <article class="person">
-        <img src="images/person-2.jpg" alt="Team member photo placeholder" loading="lazy">
-        <h3>Name</h3>
-        <p class="role">Role</p>
-        <p>A line or two about this person.</p>
+        <img src="images/person-1.jpg" alt="Portrait placeholder for Maya Chen" loading="lazy">
+        <h3>Maya Chen</h3>
+        <p class="role">President &amp; Chief Operating Officer</p>
+        <p>Runs day-to-day operations. All nine departments report to her.</p>
       </article>
-      <article class="person">
-        <img src="images/person-3.jpg" alt="Team member photo placeholder" loading="lazy">
-        <h3>Name</h3>
-        <p class="role">Role</p>
-        <p>A line or two about this person.</p>
-      </article>
+    </div>
+  </section>
+
+  <section class="section section--light org">
+    <div class="org__inner">
+      <h2 class="heading-lg">How we&rsquo;re organized</h2>
+      <div class="org-chart" aria-label="SGO organization chart">
+        <div class="org-node org-node--top"><strong>Daniel Brooks</strong><span>CEO</span></div>
+        <div class="org-line" aria-hidden="true"></div>
+        <div class="org-node org-node--top"><strong>Maya Chen</strong><span>President &amp; COO</span></div>
+        <div class="org-line" aria-hidden="true"></div>
+      </div>
+      <ul class="dept-grid">
+        <li><strong>Product Design &amp; Engineering</strong><span>Designs and tests every SGO product.</span></li>
+        <li><strong>Operations, Assembly &amp; Quality</strong><span>Builds products and checks quality.</span></li>
+        <li><strong>Purchasing &amp; Supply Chain</strong><span>Sources materials and manages suppliers.</span></li>
+        <li><strong>Sales &amp; Marketing</strong><span>Runs online and retail sales and campaigns.</span></li>
+        <li><strong>Finance &amp; Administration</strong><span>Budgets, accounting and reporting.</span></li>
+        <li><strong>Warehouse, Shipping &amp; Fulfillment</strong><span>Stores stock and ships every order.</span></li>
+        <li><strong>Customer Service</strong><span>Helps customers before and after they buy.</span></li>
+        <li><strong>Human Resources</strong><span>Hiring, training and employee support.</span></li>
+        <li><strong>Information Systems</strong><span>Runs SGO&#x27;s systems, data and security.</span></li>
+      </ul>
     </div>
   </section>
 
 </main>
-<footer class="site-footer">&copy; 2026 Summit Gear &amp; Outdoor &middot; Group 4 class project</footer>
+<footer class="site-footer">
+  <p>&copy; 2026 Summit Gear &amp; Outdoor</p>
+  <p>Class project website by Group 4: Derek Galperin, Andrew Kreitzer, Ronald Amoah and Forrest Fierro</p>
+</footer>
+<button class="guide-launcher" type="button" aria-controls="summit-guide" aria-expanded="false">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="9" cy="10.5" r="1" fill="currentColor"/><circle cx="12" cy="10.5" r="1" fill="currentColor"/><circle cx="15" cy="10.5" r="1" fill="currentColor"/></svg><span>Ask Summit Guide</span>
+</button>
+<section class="guide" id="summit-guide" role="dialog" aria-modal="false" aria-labelledby="guide-title" hidden>
+  <header class="guide__head">
+    <div>
+      <h2 id="guide-title">Summit Guide <span class="guide__badge">AI concept</span></h2>
+      <p>Find the right gear and a store that has it.</p>
+    </div>
+    <button class="guide__close" type="button" aria-label="Close Summit Guide">&times;</button>
+  </header>
+  <div class="guide__log" aria-live="polite"></div>
+  <div class="guide__chips"></div>
+  <form class="guide__form" autocomplete="off">
+    <label class="visually-hidden" for="guide-input">Message Summit Guide</label>
+    <input id="guide-input" type="text" placeholder="Try &ldquo;warm tent for 4 people&rdquo; or a ZIP code">
+    <button type="submit">Send</button>
+  </form>
+  <p class="guide__note">Concept demo for a class project. Answers are scripted, not from a live AI model.</p>
+</section>
 <script src="js/main.js"></script>
 </body>
 </html>

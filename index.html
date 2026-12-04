@@ -3,13 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SGO | Summit Gear & Outdoor</title>
-  <meta name="description" content="Summit Gear &amp; Outdoor (SGO) website, Group 4 Chapter 12 project.">
+  <title>Summit Gear & Outdoor | SGO</title>
+  <meta name="description" content="Summit Gear &amp; Outdoor (SGO): backpacks, tents, sleep systems and camp accessories.">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="">
 <header class="site-header">
-  <a class="site-title" href="index.html">SGO</a>
+  <a class="site-logo" href="index.html" aria-label="Summit Gear &amp; Outdoor, home">
+    <span class="site-logo__top">Summit</span>
+    <span class="site-logo__bottom">Gear &amp; Outdoor</span>
+  </a>
   <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   <div class="header-right">
     <nav class="main-nav" aria-label="Main"><a href="shop.html">Shop</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
@@ -24,51 +27,119 @@
 <main>
 
   <section class="hero">
-    <div class="hero__bg" role="img" aria-label="Orange heels on a sandy backdrop"></div>
+    <div class="hero__bg" role="img" aria-label="Hiking backpack on a mountain ridge"></div>
     <svg class="hero__wave" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true">
       <path d="M0 40C150 0 300 0 450 40S750 80 900 40 1125 10 1200 25V100H0Z" fill="#F0F9FA"/>
       <path d="M0 40C150 0 300 0 450 40S750 80 900 40 1125 10 1200 25" fill="none" stroke="#BD4F0A" stroke-width="3" vector-effect="non-scaling-stroke"/>
     </svg>
     <div class="hero__content">
       <h1 class="heading-xl">Summit Gear&nbsp;&amp; Outdoor</h1>
-      <p>Video placeholder</p>
+      <p>Gear for the trail, the campsite and everything in between.</p>
     </div>
   </section>
 
   <section class="section section--light">
-    <div class="container product-grid product-grid--3">
-      <article class="product-card" data-product="terra-chunk">
-        <div class="product-card__media ratio-2x3"><img src="images/terra-chunk.jpg" alt="Terra chunk" loading="lazy"></div>
-        <h3 class="product-card__title">Terra chunk</h3>
-        <p class="product-card__price">$129.00</p>
-        <p class="product-card__limit">Limit 1 per order</p>
-        <label for="size-terra-chunk-ratio-2x3">Size:</label>
-        <select class="select" id="size-terra-chunk-ratio-2x3"><option value="">Select Size</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option></select>
+    <div class="container">
+      <div class="section-head">
+        <h2 class="heading-lg">Our gear</h2>
+        <a class="text-link" href="shop.html">Shop all four lines &rarr;</a>
+      </div>
+      <div class="product-grid product-grid--4">
+      <article class="product-card" data-product="trailpro-backpack">
+        <div class="product-card__media ratio-4x3"><img src="images/trailpro-backpack.jpg" alt="TrailPro 65L Backpack" loading="lazy"></div>
+        <p class="product-card__line">TrailPro Backpacks</p>
+        <h3 class="product-card__title">TrailPro 65L Backpack</h3>
+        <p class="product-card__price">$219.00</p>
+        <p class="product-card__desc">A 65-liter trekking pack for 2 to 5 day trips.</p>
+        <label for="home-trailpro-backpack">Torso size:</label>
+        <select class="select" id="home-trailpro-backpack"><option value="">Select an option</option><option value="S/M (15–18 in)">S/M (15–18 in)</option><option value="M/L (18–21 in)">M/L (18–21 in)</option></select>
         <button class="btn btn--solid" type="button" data-add-to-cart>Add to cart</button>
       </article>
-      <article class="product-card" data-product="naranja-heel">
-        <div class="product-card__media ratio-2x3"><img src="images/naranja-heel.jpg" alt="Naranja heel" loading="lazy"></div>
-        <h3 class="product-card__title">Naranja heel</h3>
-        <p class="product-card__price">$165.00</p>
-        <p class="product-card__limit">Limit 1 per order</p>
-        <label for="size-naranja-heel-ratio-2x3">Size:</label>
-        <select class="select" id="size-naranja-heel-ratio-2x3"><option value="">Select Size</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option></select>
+      <article class="product-card" data-product="alpinelite-tent">
+        <div class="product-card__media ratio-4x3"><img src="images/alpinelite-tent.jpg" alt="AlpineLite 4-Person Dome Tent" loading="lazy"></div>
+        <p class="product-card__line">AlpineLite Tents</p>
+        <h3 class="product-card__title">AlpineLite 4-Person Dome Tent</h3>
+        <p class="product-card__price">$199.00</p>
+        <p class="product-card__desc">A freestanding 3-season tent that sets up in about 5 minutes.</p>
+        <label for="home-alpinelite-tent">Color:</label>
+        <select class="select" id="home-alpinelite-tent"><option value="">Select an option</option><option value="Olive Green">Olive Green</option><option value="Slate Gray">Slate Gray</option></select>
         <button class="btn btn--solid" type="button" data-add-to-cart>Add to cart</button>
       </article>
-      <article class="product-card" data-product="chiquita-heel">
-        <div class="product-card__media ratio-2x3"><img src="images/chiquita-heel.jpg" alt="Chiquita heel" loading="lazy"></div>
-        <h3 class="product-card__title">Chiquita heel</h3>
-        <p class="product-card__price">$120.00</p>
-        <p class="product-card__limit">Limit 1 per order</p>
-        <label for="size-chiquita-heel-ratio-2x3">Size:</label>
-        <select class="select" id="size-chiquita-heel-ratio-2x3"><option value="">Select Size</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option></select>
+      <article class="product-card" data-product="summitsleep-system">
+        <div class="product-card__media ratio-4x3"><img src="images/summitsleep-system.jpg" alt="SummitSleep Queen Sleep System" loading="lazy"></div>
+        <p class="product-card__line">SummitSleep Systems</p>
+        <h3 class="product-card__title">SummitSleep Queen Sleep System</h3>
+        <p class="product-card__price">$249.00</p>
+        <p class="product-card__desc">Everything you need for a full night&#x27;s sleep outside.</p>
+        <label for="home-summitsleep-system">Sleeping bag rating:</label>
+        <select class="select" id="home-summitsleep-system"><option value="">Select an option</option><option value="35°F (summer)">35°F (summer)</option><option value="20°F (3-season)">20°F (3-season)</option></select>
         <button class="btn btn--solid" type="button" data-add-to-cart>Add to cart</button>
       </article>
+      <article class="product-card" data-product="trekcore-kit">
+        <div class="product-card__media ratio-4x3"><img src="images/trekcore-kit.jpg" alt="TrekCore Camp Essentials Kit" loading="lazy"></div>
+        <p class="product-card__line">TrekCore Accessories</p>
+        <h3 class="product-card__title">TrekCore Camp Essentials Kit</h3>
+        <p class="product-card__price">$99.00</p>
+        <p class="product-card__desc">The small tools that make camp work.</p>
+        <label for="home-trekcore-kit">Knife edge:</label>
+        <select class="select" id="home-trekcore-kit"><option value="">Select an option</option><option value="Plain edge">Plain edge</option><option value="Partly serrated">Partly serrated</option></select>
+        <button class="btn btn--solid" type="button" data-add-to-cart>Add to cart</button>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--white ai-section" id="summit-guide-concept">
+    <div class="container ai-grid">
+      <div>
+        <p class="eyebrow">Concept: AI shopping assistant</p>
+        <h2 class="heading-lg">Meet Summit Guide</h2>
+        <p class="ai-lead">Summit Guide is a proposed chatbot that helps customers find the right gear and the closest store that has it in stock. Customers describe their trip in plain words and Summit Guide does the rest.</p>
+        <ul class="ai-points">
+          <li><strong>Find the right product.</strong> &ldquo;I need something warm for a cold night with my family&rdquo; points the customer to the SummitSleep system and a 4-person tent.</li>
+          <li><strong>Find a store.</strong> The customer enters a city or ZIP code and Summit Guide lists nearby SGO stores and whether each item is in stock.</li>
+          <li><strong>Plan a whole trip.</strong> Summit Guide builds a packing list from all four product lines with a total price.</li>
+          <li><strong>Privacy by design.</strong> Location is only used if the customer types it in or opts in. Chats are not used for marketing without consent.</li>
+        </ul>
+        <button class="btn btn--solid btn--inline" type="button" data-open-guide>Try the Summit Guide demo</button>
+      </div>
+      <div class="ai-diagram" aria-label="How Summit Guide works">
+        <p class="ai-diagram__title">How it would work</p>
+        <ol>
+          <li><span>1</span><div><strong>Customer asks</strong><p>Types a question or a ZIP code in the chat window.</p></div></li>
+          <li><span>2</span><div><strong>AI understands the need</strong><p>A language model picks out the activity, group size, weather and budget.</p></div></li>
+          <li><span>3</span><div><strong>Checks SGO systems</strong><p>Looks up the product catalog and each store&rsquo;s inventory.</p></div></li>
+          <li><span>4</span><div><strong>Recommends</strong><p>Answers with matching products, prices and the nearest store that has them.</p></div></li>
+        </ol>
+      </div>
     </div>
   </section>
 
 </main>
-<footer class="site-footer">&copy; 2026 Summit Gear &amp; Outdoor &middot; Group 4 class project</footer>
+<footer class="site-footer">
+  <p>&copy; 2026 Summit Gear &amp; Outdoor</p>
+  <p>Class project website by Group 4: Derek Galperin, Andrew Kreitzer, Ronald Amoah and Forrest Fierro</p>
+</footer>
+<button class="guide-launcher" type="button" aria-controls="summit-guide" aria-expanded="false">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="9" cy="10.5" r="1" fill="currentColor"/><circle cx="12" cy="10.5" r="1" fill="currentColor"/><circle cx="15" cy="10.5" r="1" fill="currentColor"/></svg><span>Ask Summit Guide</span>
+</button>
+<section class="guide" id="summit-guide" role="dialog" aria-modal="false" aria-labelledby="guide-title" hidden>
+  <header class="guide__head">
+    <div>
+      <h2 id="guide-title">Summit Guide <span class="guide__badge">AI concept</span></h2>
+      <p>Find the right gear and a store that has it.</p>
+    </div>
+    <button class="guide__close" type="button" aria-label="Close Summit Guide">&times;</button>
+  </header>
+  <div class="guide__log" aria-live="polite"></div>
+  <div class="guide__chips"></div>
+  <form class="guide__form" autocomplete="off">
+    <label class="visually-hidden" for="guide-input">Message Summit Guide</label>
+    <input id="guide-input" type="text" placeholder="Try &ldquo;warm tent for 4 people&rdquo; or a ZIP code">
+    <button type="submit">Send</button>
+  </form>
+  <p class="guide__note">Concept demo for a class project. Answers are scripted, not from a live AI model.</p>
+</section>
 <script src="js/main.js"></script>
 </body>
 </html>
