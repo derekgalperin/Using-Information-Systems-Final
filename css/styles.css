@@ -355,3 +355,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 300; margin: 0; letter-sp
 .product-card[data-product] { display: flex; flex-direction: column; }
 .product-card[data-product] .product-card__desc { flex-grow: 1; }
 .contact-side[src*="alpinelite"] { object-position: 62% center; }
+
+/* Leadership silhouettes */
+.leaders { max-width: 900px; gap: 24px; }
+.leaders .person img { aspect-ratio: 1029 / 720; width: 100%; object-fit: cover; }
